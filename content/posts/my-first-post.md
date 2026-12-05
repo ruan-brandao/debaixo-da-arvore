@@ -1,6 +1,6 @@
 ---
 date: '2026-12-01T16:18:39-03:00'
-draft: true
+draft: false
 title: 'Primeiro post'
 ---
 

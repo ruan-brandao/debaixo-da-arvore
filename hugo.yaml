@@ -17,7 +17,7 @@ params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: Debaixo da árvore
   description: "ExampleSite description"
-  keywords: [Blog, Portfolio, PaperMod]
+  keywords: [Blog, PaperMod]
   author: Ruan Brandão
   images: ["<link or path of image for opengraph, twitter-cards>"]
   DateFormat: "2 de Janeiro de 2006"
