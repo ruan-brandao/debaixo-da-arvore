@@ -47,27 +47,11 @@ params:
     favicon16x16: "/favicon-16x16.png"
     favicon32x32: "/favicon-32x32.png"
     apple_touch_icon: "/apple-touch-icon.png"
-    # safari_pinned_tab: "<link / abs url>"
 
   label:
     text: "Debaixo da árvore"
     icon: /apple-touch-icon.png
     iconHeight: 35
-
-  # profile-mode
-  profileMode:
-    enabled: false # needs to be explicitly set
-    title: Debaixo da árvore
-    subtitle: "Debaixo da árvore"
-    imageUrl: "https://cdn.bsky.app/img/avatar/plain/did:plc:sy5acbwg5fr6xojg3rfsmyxv/bafkreictegk2kjkypfualoubyejz6kmnkkriktdsccyejupwsdd7kfqri4"
-    imageWidth: 120
-    imageHeight: 120
-    imageTitle: my image
-    buttons:
-      - name: Posts
-        url: posts
-      - name: Tags
-        url: tags
 
   # home-info mode
   homeInfoParams:
