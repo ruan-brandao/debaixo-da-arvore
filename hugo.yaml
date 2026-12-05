@@ -55,8 +55,8 @@ params:
 
   # home-info mode
   homeInfoParams:
-    Title: "Olá \U0001F333"
-    Content: Chega mais, puxa uma cadeira e vamo conversar.
+    Title: "Debaixo da árvore \U0001F333"
+    Content: Meu cantinho na internet pra falar sobre o que passa na minha mente.
 
   socialIcons:
     - name: bluesky
@@ -82,9 +82,9 @@ params:
     keys: ["title", "permalink", "summary", "content"]
 menu:
   main:
-    - identifier: categories
-      name: categories
-      url: /categories/
+    - identifier: categorias
+      name: categorias
+      url: /categorias/
       weight: 10
     - identifier: tags
       name: tags
